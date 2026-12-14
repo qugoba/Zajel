@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>زاجل — مسح رمز QR</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#0E0B0A',
+        'on-background': '#F7F3EE',
+        'surface': '#181311',
+        'on-surface': '#F7F3EE',
+        'on-surface-variant': '#A89B93',
+        'surface-elevated': '#231C19',
+        'on-surface-elevated': '#F7F3EE',
+        'outline': '#2E2521',
+        'outline-variant': '#3D312C',
+        'phoenix-ember': '#EB5A28',
+        'phoenix-ember-deep': '#AD3300',
+        'golden-amber': '#E5A93C',
+        'on-golden-amber': '#0E0B0A',
+        'success': '#34C77B',
+        'on-success': '#0E0B0A',
+        'error': '#F04438',
+        'on-error': '#0E0B0A',
+        'pure-white': '#FFFFFF',
+        'pure-black': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"Inter"', 'monospace'],
+      },
+      fontSize: {
+        'display-speed': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-pin': ['24px', { lineHeight: '32px', letterSpacing: '4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+        'mono-num': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'state-transition': '180ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'state-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'state-transition': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="relative min-h-[884px] max-w-md mx-auto bg-surface overflow-hidden flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Simulated Camera Sensor Grid Background + 65% Dark Obsidian Mask -->
+    <div class="absolute inset-0 bg-background/65 z-0 pointer-events-none"></div>
+
+    <!-- Top Bar Over Viewfinder -->
+    <header class="relative z-10 px-lg pt-lg flex items-center justify-between">
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="رجوع" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface border border-outline text-on-surface transition-colors duration-tap-feedback hover:bg-surface-elevated">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+      </button>
+
+      <h1 class="font-headline text-title-md text-on-surface bg-surface-elevated border border-outline rounded-full px-lg py-xs" data-design-text-token="title-md">مسح رمز QR</h1>
+
+      <button data-component-id="button-icon-circle" data-component-type="button" data-component-variant="icon" type="button" aria-label="تشغيل الفلاش" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-elevated border border-outline text-golden-amber transition-colors duration-tap-feedback hover:bg-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">flashlight_on</span>
+      </button>
+    </header>
+
+    <!-- 24px Rounded Square Cutout with Luminous #EB5A28 Corner Brackets -->
+    <main class="relative z-10 flex flex-col items-center justify-center my-auto px-lg">
+      <div class="relative w-[248px] h-[248px] rounded-2xl bg-background/30 border border-outline flex items-center justify-center">
+        <!-- Corner Brackets -->
+        <span class="absolute -top-[1px] -right-[1px] w-8 h-8 border-t-[3px] border-r-[3px] border-phoenix-ember rounded-tr-2xl"></span>
+        <span class="absolute -top-[1px] -left-[1px] w-8 h-8 border-t-[3px] border-l-[3px] border-phoenix-ember rounded-tl-2xl"></span>
+        <span class="absolute -bottom-[1px] -right-[1px] w-8 h-8 border-b-[3px] border-r-[3px] border-phoenix-ember rounded-br-2xl"></span>
+        <span class="absolute -bottom-[1px] -left-[1px] w-8 h-8 border-b-[3px] border-l-[3px] border-phoenix-ember rounded-bl-2xl"></span>
+
+        <!-- Subtle Scan Line -->
+        <div class="w-4/5 h-1 bg-phoenix-ember/80 rounded-full"></div>
+      </div>
+    </main>
+
+    <!-- Bottom Hint Pill -->
+    <footer class="relative z-10 px-lg pb-2xl flex flex-col items-center gap-md">
+      <div class="bg-surface-elevated border border-outline rounded-full px-xl py-sm flex items-center gap-sm">
+        <span class="material-symbols-outlined text-title-md text-phoenix-ember" aria-hidden="true">center_focus_strong</span>
+        <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">وجّه الكاميرا نحو رمز QR على جهاز المستلم</span>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

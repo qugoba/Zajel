@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>زاجل — اختيار الملفات</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#0E0B0A',
+        'on-background': '#F7F3EE',
+        'surface': '#181311',
+        'on-surface': '#F7F3EE',
+        'on-surface-variant': '#A89B93',
+        'surface-elevated': '#231C19',
+        'on-surface-elevated': '#F7F3EE',
+        'outline': '#2E2521',
+        'outline-variant': '#3D312C',
+        'phoenix-ember': '#EB5A28',
+        'phoenix-ember-deep': '#AD3300',
+        'golden-amber': '#E5A93C',
+        'on-golden-amber': '#0E0B0A',
+        'success': '#34C77B',
+        'on-success': '#0E0B0A',
+        'error': '#F04438',
+        'on-error': '#0E0B0A',
+        'pure-white': '#FFFFFF',
+        'pure-black': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"Inter"', 'monospace'],
+      },
+      fontSize: {
+        'display-speed': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-pin': ['24px', { lineHeight: '32px', letterSpacing: '4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+        'mono-num': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'state-transition': '180ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'state-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'state-transition': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Content -->
+    <div class="px-lg pt-lg pb-3xl flex flex-col gap-lg">
+      <!-- Contextual Header -->
+      <header class="flex items-center justify-between gap-md">
+        <div class="flex items-center gap-md">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="رجوع" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface border border-outline text-on-surface transition-colors duration-tap-feedback ease-tap-feedback hover:bg-surface-elevated">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+          <h1 class="font-headline text-headline-md text-on-background" data-design-text-token="headline-md">اختيار الملفات</h1>
+        </div>
+        <button type="button" class="font-label text-label-md text-on-surface-variant hover:text-on-surface px-sm py-xs" data-design-text-token="label-md">تحديد الكل</button>
+      </header>
+
+      <!-- Underline Tabs -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+        <div role="tablist" aria-label="تصنيف الملفات" class="grid grid-cols-4 border-b border-outline">
+          <button role="tab" id="tab-photos" aria-selected="true" aria-controls="panel-photos" tabindex="0" class="pb-md border-b-2 border-phoenix-ember text-on-surface font-label text-label-lg text-center">
+            <span data-design-text-token="label-lg">الصور</span>
+          </button>
+          <button role="tab" id="tab-video" aria-selected="false" aria-controls="panel-video" tabindex="-1" class="pb-md border-b-2 border-transparent text-on-surface-variant font-label text-label-lg text-center hover:text-on-surface">
+            <span data-design-text-token="label-lg">الفيديو</span>
+          </button>
+          <button role="tab" id="tab-apps" aria-selected="false" aria-controls="panel-apps" tabindex="-1" class="pb-md border-b-2 border-transparent text-on-surface-variant font-label text-label-lg text-center hover:text-on-surface">
+            <span data-design-text-token="label-lg">التطبيقات</span>
+          </button>
+          <button role="tab" id="tab-files" aria-selected="false" aria-controls="panel-files" tabindex="-1" class="pb-md border-b-2 border-transparent text-on-surface-variant font-label text-label-lg text-center hover:text-on-surface">
+            <span data-design-text-token="label-lg">الملفات</span>
+          </button>
+        </div>
+
+        <!-- Photos Grid Panel -->
+        <div role="tabpanel" id="panel-photos" aria-labelledby="tab-photos" tabindex="0" class="pt-lg grid grid-cols-3 gap-sm">
+          <!-- Item 1 (Selected) -->
+          <button type="button" data-size="42.4" data-selected="true" class="media-item relative aspect-square rounded-md bg-surface border-2 border-phoenix-ember overflow-hidden flex flex-col justify-between p-md text-right">
+            <div class="flex items-center justify-between w-full">
+              <span class="check-badge w-5 h-5 rounded-full bg-phoenix-ember text-pure-white inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check</span>
+              </span>
+              <span class="font-mono text-label-sm text-on-surface-variant bg-surface-elevated px-xs rounded-sm tabular-nums" dir="ltr">RAW</span>
+            </div>
+            <div class="flex items-center justify-center my-auto">
+              <span class="material-symbols-outlined text-headline-lg text-phoenix-ember" aria-hidden="true">landscape</span>
+            </div>
+            <span class="font-mono text-label-sm text-on-surface tabular-nums truncate w-full text-left" dir="ltr" data-design-text-token="label-sm">42.4 MB</span>
+          </button>
+
+          <!-- Item 2 (Unselected) -->
+          <button type="button" data-size="18.6" data-selected="false" class="media-item relative aspect-square rounded-md bg-surface border border-outline overflow-hidden flex flex-col justify-between p-md text-right hover:border-outline-variant">
+            <div class="flex items-center justify-between w-full">
+              <span class="check-badge w-5 h-5 rounded-full bg-surface-elevated border border-outline-variant inline-flex items-center justify-center"></span>
+              <span class="font-mono text-label-sm text-on-surface-variant bg-surface-elevated px-xs rounded-sm tabular-nums" dir="ltr">JPG</span>
+            </div>
+            <div class="flex items-center justify-center my-auto">
+              <span class="material-symbols-outlined text-headline-lg text-on-surface-variant" aria-hidden="true">image</span>
+            </div>
+            <span class="font-mono text-label-sm text-on-surface-variant tabular-nums truncate w-full text-left" dir="ltr" data-design-text-token="label-sm">18.6 MB</span>
+          </button>
+
+          <!-- Item 3 (Selected) -->
+          <button type="button" data-size="64.0" data-selected="true" class="media-item relative aspect-square rounded-md bg-surface border-2 border-phoenix-ember overflow-hidden flex flex-col justify-between p-md text-right">
+            <div class="flex items-center justify-between w-full">
+              <span class="check-badge w-5 h-5 rounded-full bg-phoenix-ember text-pure-white inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check</span>
+              </span>
+              <span class="font-mono text-label-sm text-on-surface-variant bg-surface-elevated px-xs rounded-sm tabular-nums" dir="ltr">DNG</span>
+            </div>
+            <div class="flex items-center justify-center my-auto">
+              <span class="material-symbols-outlined text-headline-lg text-golden-amber" aria-hidden="true">architecture</span>
+            </div>
+            <span class="font-mono text-label-sm text-on-surface tabular-nums truncate w-full text-left" dir="ltr" data-design-text-token="label-sm">64.0 MB</span>
+          </button>
+
+          <!-- Item 4 (Unselected) -->
+          <button type="button" data-size="11.2" data-selected="false" class="media-item relative aspect-square rounded-md bg-surface border border-outline overflow-hidden flex flex-col justify-between p-md text-right hover:border-outline-variant">
+            <div class="flex items-center justify-between w-full">
+              <span class="check-badge w-5 h-5 rounded-full bg-surface-elevated border border-outline-variant inline-flex items-center justify-center"></span>
+              <span class="font-mono text-label-sm text-on-surface-variant bg-surface-elevated px-xs rounded-sm tabular-nums" dir="ltr">PNG</span>
+            </div>
+            <div class="flex items-center justify-center my-auto">
+              <span class="material-symbols-outlined text-headline-lg text-on-surface-variant" aria-hidden="true">screenshot_monitor</span>
+            </div>
+            <span class="font-mono text-label-sm text-on-surface-variant tabular-nums truncate w-full text-left" dir="ltr" data-design-text-token="label-sm">11.2 MB</span>
+          </button>
+
+          <!-- Item 5 (Selected) -->
+          <button type="button" data-size="36.4" data-selected="true" class="media-item relative aspect-square rounded-md bg-surface border-2 border-phoenix-ember overflow-hidden flex flex-col justify-between p-md text-right">
+            <div class="flex items-center justify-between w-full">
+              <span class="check-badge w-5 h-5 rounded-full bg-phoenix-ember text-pure-white inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check</span>
+              </span>
+              <span class="font-mono text-label-sm text-on-surface-variant bg-surface-elevated px-xs rounded-sm tabular-nums" dir="ltr">RAW</span>
+            </div>
+            <div class="flex items-center justify-center my-auto">
+              <span class="material-symbols-outlined text-headline-lg text-phoenix-ember" aria-hidden="true">wb_twilight</span>
+            </div>
+            <span class="font-mono text-label-sm text-on-surface tabular-nums truncate w-full text-left" dir="ltr" data-design-text-token="label-sm">36.4 MB</span>
+          </button>
+
+          <!-- Item 6 (Unselected) -->
+          <button type="button" data-size="8.9" data-selected="false" class="media-item relative aspect-square rounded-md bg-surface border border-outline overflow-hidden flex flex-col justify-between p-md text-right hover:border-outline-variant">
+            <div class="flex items-center justify-between w-full">
+              <span class="check-badge w-5 h-5 rounded-full bg-surface-elevated border border-outline-variant inline-flex items-center justify-center"></span>
+              <span class="font-mono text-label-sm text-on-surface-variant bg-surface-elevated px-xs rounded-sm tabular-nums" dir="ltr">JPG</span>
+            </div>
+            <div class="flex items-center justify-center my-auto">
+              <span class="material-symbols-outlined text-headline-lg text-on-surface-variant" aria-hidden="true">photo_camera</span>
+            </div>
+            <span class="font-mono text-label-sm text-on-surface-variant tabular-nums truncate w-full text-left" dir="ltr" data-design-text-token="label-sm">8.9 MB</span>
+          </button>
+
+          <!-- Item 7 (Unselected) -->
+          <button type="button" data-size="22.5" data-selected="false" class="media-item relative aspect-square rounded-md bg-surface border border-outline overflow-hidden flex flex-col justify-between p-md text-right hover:border-outline-variant">
+            <div class="flex items-center justify-between w-full">
+              <span class="check-badge w-5 h-5 rounded-full bg-surface-elevated border border-outline-variant inline-flex items-center justify-center"></span>
+              <span class="font-mono text-label-sm text-on-surface-variant bg-surface-elevated px-xs rounded-sm tabular-nums" dir="ltr">HEIC</span>
+            </div>
+            <div class="flex items-center justify-center my-auto">
+              <span class="material-symbols-outlined text-headline-lg text-on-surface-variant" aria-hidden="true">terrain</span>
+            </div>
+            <span class="font-mono text-label-sm text-on-surface-variant tabular-nums truncate w-full text-left" dir="ltr" data-design-text-token="label-sm">22.5 MB</span>
+          </button>
+
+          <!-- Item 8 (Unselected) -->
+          <button type="button" data-size="14.1" data-selected="false" class="media-item relative aspect-square rounded-md bg-surface border border-outline overflow-hidden flex flex-col justify-between p-md text-right hover:border-outline-variant">
+            <div class="flex items-center justify-between w-full">
+              <span class="check-badge w-5 h-5 rounded-full bg-surface-elevated border border-outline-variant inline-flex items-center justify-center"></span>
+              <span class="font-mono text-label-sm text-on-surface-variant bg-surface-elevated px-xs rounded-sm tabular-nums" dir="ltr">JPG</span>
+            </div>
+            <div class="flex items-center justify-center my-auto">
+              <span class="material-symbols-outlined text-headline-lg text-on-surface-variant" aria-hidden="true">filter_hdr</span>
+            </div>
+            <span class="font-mono text-label-sm text-on-surface-variant tabular-nums truncate w-full text-left" dir="ltr" data-design-text-token="label-sm">14.1 MB</span>
+          </button>
+
+          <!-- Item 9 (Unselected) -->
+          <button type="button" data-size="19.3" data-selected="false" class="media-item relative aspect-square rounded-md bg-surface border border-outline overflow-hidden flex flex-col justify-between p-md text-right hover:border-outline-variant">
+            <div class="flex items-center justify-between w-full">
+              <span class="check-badge w-5 h-5 rounded-full bg-surface-elevated border border-outline-variant inline-flex items-center justify-center"></span>
+              <span class="font-mono text-label-sm text-on-surface-variant bg-surface-elevated px-xs rounded-sm tabular-nums" dir="ltr">RAW</span>
+            </div>
+            <div class="flex items-center justify-center my-auto">
+              <span class="material-symbols-outlined text-headline-lg text-on-surface-variant" aria-hidden="true">panorama</span>
+            </div>
+            <span class="font-mono text-label-sm text-on-surface-variant tabular-nums truncate w-full text-left" dir="ltr" data-design-text-token="label-sm">19.3 MB</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Bottom Action Bar -->
+    <footer class="sticky bottom-0 z-10 bg-surface-elevated border-t border-outline px-lg py-md flex items-center justify-between gap-md">
+      <div class="flex flex-col">
+        <span id="selected-count-label" class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">3 عناصر محددة</span>
+        <span id="selected-size-label" class="font-mono text-mono-num text-on-surface-variant tabular-nums" dir="ltr" data-design-text-token="mono-num">142.8 MB</span>
+      </div>
+
+      <button id="send-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-sm px-2xl py-md rounded-lg bg-phoenix-ember text-background font-label text-label-lg transition-colors duration-tap-feedback ease-tap-feedback hover:bg-phoenix-ember-deep hover:text-pure-white">
+        <span id="send-btn-text" data-design-text-token="label-lg">إرسال (3)</span>
+        <span class="material-symbols-outlined text-title-md text-background" aria-hidden="true">north_east</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>

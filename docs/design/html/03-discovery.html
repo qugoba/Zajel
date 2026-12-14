@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>زاجل — البحث عن أجهزة</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#0E0B0A',
+        'on-background': '#F7F3EE',
+        'surface': '#181311',
+        'on-surface': '#F7F3EE',
+        'on-surface-variant': '#A89B93',
+        'surface-elevated': '#231C19',
+        'on-surface-elevated': '#F7F3EE',
+        'outline': '#2E2521',
+        'outline-variant': '#3D312C',
+        'phoenix-ember': '#EB5A28',
+        'phoenix-ember-deep': '#AD3300',
+        'golden-amber': '#E5A93C',
+        'on-golden-amber': '#0E0B0A',
+        'success': '#34C77B',
+        'on-success': '#0E0B0A',
+        'error': '#F04438',
+        'on-error': '#0E0B0A',
+        'pure-white': '#FFFFFF',
+        'pure-black': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"Inter"', 'monospace'],
+      },
+      fontSize: {
+        'display-speed': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-pin': ['24px', { lineHeight: '32px', letterSpacing: '4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+        'mono-num': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'state-transition': '180ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'state-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'state-transition': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto px-lg py-lg flex flex-col justify-between gap-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Header -->
+    <header class="flex items-center justify-between gap-md">
+      <div class="flex items-center gap-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="رجوع" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface border border-outline text-on-surface transition-colors duration-tap-feedback ease-tap-feedback hover:bg-surface-elevated">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </button>
+        <div>
+          <h1 class="font-headline text-headline-md text-on-background" data-design-text-token="headline-md">البحث عن أجهزة</h1>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">جاري المسح عبر Wi-Fi Direct · 3 أجهزة قريبة</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Radar Visualization -->
+    <main class="relative flex items-center justify-center py-xl my-auto">
+      <div class="relative w-[320px] h-[320px] flex items-center justify-center">
+        <!-- 3 Subtle Thin Rings -->
+        <div class="absolute w-[312px] h-[312px] rounded-full border border-outline"></div>
+        <div class="absolute w-[224px] h-[224px] rounded-full border border-outline-variant"></div>
+        <div class="absolute w-[136px] h-[136px] rounded-full border border-phoenix-ember/30"></div>
+
+        <!-- Center 14px Nawat Core Dot -->
+        <div class="relative z-10 flex flex-col items-center gap-xs">
+          <div class="w-4 h-4 rounded-full bg-phoenix-ember" aria-label="نواة زاجل"></div>
+          <span class="font-mono text-label-sm text-on-surface-variant tabular-nums" dir="ltr" data-design-text-token="label-sm">Zajel-81ad</span>
+        </div>
+
+        <!-- Nearby Device 1 (Top Right) -->
+        <button type="button" class="absolute top-6 right-6 flex flex-col items-center gap-xs group">
+          <div class="w-[52px] h-[52px] rounded-full bg-surface-elevated border-[1.5px] border-golden-amber flex items-center justify-center text-on-surface transition-colors duration-tap-feedback group-hover:bg-surface">
+            <span class="material-symbols-outlined text-headline-md text-golden-amber" aria-hidden="true">smartphone</span>
+          </div>
+          <span class="font-mono text-label-sm text-on-surface bg-surface border border-outline rounded-full px-sm py-xs tabular-nums" dir="ltr" data-design-text-token="label-sm">Zajel-4f92</span>
+        </button>
+
+        <!-- Nearby Device 2 (Left) -->
+        <button type="button" class="absolute top-28 left-2 flex flex-col items-center gap-xs group">
+          <div class="w-[52px] h-[52px] rounded-full bg-surface-elevated border-[1.5px] border-golden-amber flex items-center justify-center text-on-surface transition-colors duration-tap-feedback group-hover:bg-surface">
+            <span class="material-symbols-outlined text-headline-md text-golden-amber" aria-hidden="true">laptop_mac</span>
+          </div>
+          <span class="font-mono text-label-sm text-on-surface bg-surface border border-outline rounded-full px-sm py-xs tabular-nums" dir="ltr" data-design-text-token="label-sm">MacBook-Sami</span>
+        </button>
+
+        <!-- Nearby Device 3 (Bottom Right) -->
+        <button type="button" class="absolute bottom-4 right-12 flex flex-col items-center gap-xs group">
+          <div class="w-[52px] h-[52px] rounded-full bg-surface-elevated border-[1.5px] border-golden-amber flex items-center justify-center text-on-surface transition-colors duration-tap-feedback group-hover:bg-surface">
+            <span class="material-symbols-outlined text-headline-md text-golden-amber" aria-hidden="true">tablet_mac</span>
+          </div>
+          <span class="font-mono text-label-sm text-on-surface bg-surface border border-outline rounded-full px-sm py-xs tabular-nums" dir="ltr" data-design-text-token="label-sm">Galaxy-A55</span>
+        </button>
+      </div>
+    </main>
+
+    <!-- Bottom Helper & Two Secondary Buttons -->
+    <footer class="flex flex-col gap-md">
+      <p class="font-body text-body-sm text-on-surface-variant text-center" data-design-text-token="body-sm">اضغط على الجهاز المستلم لبدء الإرسال الفوري</p>
+      <div class="grid grid-cols-2 gap-md">
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex items-center justify-center gap-sm px-lg py-md rounded-md bg-surface-elevated border border-outline text-on-surface-elevated font-label text-label-md transition-colors duration-tap-feedback ease-tap-feedback hover:border-outline-variant">
+          <span class="material-symbols-outlined text-title-md text-golden-amber" aria-hidden="true">qr_code_2</span>
+          <span data-design-text-token="label-md">إظهار QR</span>
+        </button>
+
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex items-center justify-center gap-sm px-lg py-md rounded-md bg-surface-elevated border border-outline text-on-surface-elevated font-label text-label-md transition-colors duration-tap-feedback ease-tap-feedback hover:border-outline-variant">
+          <span class="material-symbols-outlined text-title-md text-phoenix-ember" aria-hidden="true">wifi_tethering</span>
+          <span data-design-text-token="label-md">Wi-Fi Direct</span>
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

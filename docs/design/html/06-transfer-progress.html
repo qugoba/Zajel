@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>زاجل — جاري الإرسال</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#0E0B0A',
+        'on-background': '#F7F3EE',
+        'surface': '#181311',
+        'on-surface': '#F7F3EE',
+        'on-surface-variant': '#A89B93',
+        'surface-elevated': '#231C19',
+        'on-surface-elevated': '#F7F3EE',
+        'outline': '#2E2521',
+        'outline-variant': '#3D312C',
+        'phoenix-ember': '#EB5A28',
+        'phoenix-ember-deep': '#AD3300',
+        'golden-amber': '#E5A93C',
+        'on-golden-amber': '#0E0B0A',
+        'success': '#34C77B',
+        'on-success': '#0E0B0A',
+        'error': '#F04438',
+        'on-error': '#0E0B0A',
+        'pure-white': '#FFFFFF',
+        'pure-black': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"Inter"', 'monospace'],
+      },
+      fontSize: {
+        'display-speed': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-pin': ['24px', { lineHeight: '32px', letterSpacing: '4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+        'mono-num': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'state-transition': '180ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'state-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'state-transition': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto px-lg py-lg flex flex-col justify-between gap-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Header -->
+    <header class="flex items-center justify-between">
+      <div class="flex items-center gap-sm">
+        <span class="material-symbols-outlined text-headline-md text-phoenix-ember" aria-hidden="true">north_east</span>
+        <h1 class="font-headline text-headline-md text-on-background" data-design-text-token="headline-md">جاري الإرسال</h1>
+      </div>
+      <span dir="ltr" class="font-mono text-mono-num text-on-surface bg-surface border border-outline rounded-full px-md py-xs tabular-nums" data-design-text-token="mono-num">Zajel-4f92</span>
+    </header>
+
+    <!-- Prominent Speed Readout & Progress -->
+    <main class="flex flex-col gap-xl">
+      <section class="flex flex-col items-center gap-md py-lg">
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">سرعة النقل المباشر</span>
+        <div dir="ltr" class="font-display text-display-speed text-phoenix-ember tabular-nums" data-design-text-token="display-speed">34.7 MB/s</div>
+
+        <!-- Two Stat Chips -->
+        <div class="grid grid-cols-2 gap-sm w-full">
+          <div class="bg-surface-elevated border border-outline rounded-md px-md py-sm flex flex-col items-center gap-xs">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">البيانات المنقولة</span>
+            <span dir="ltr" class="font-mono text-mono-num text-on-surface tabular-nums" data-design-text-token="mono-num">142.8 / 348.0 MB</span>
+          </div>
+          <div class="bg-surface-elevated border border-outline rounded-md px-md py-sm flex flex-col items-center gap-xs">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">الوقت المتبقي</span>
+            <span dir="ltr" class="font-mono text-mono-num text-on-surface tabular-nums" data-design-text-token="mono-num">00:06</span>
+          </div>
+        </div>
+
+        <!-- 6px Pill Progress Bar with Linear Gradient #EB5A28 -> #E5A93C -->
+        <div class="w-full flex flex-col gap-xs pt-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">التقدم الإجمالي</span>
+            <span dir="ltr" class="font-mono text-mono-num text-golden-amber tabular-nums" data-design-text-token="mono-num">41%</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-surface-elevated overflow-hidden" role="progressbar" aria-valuenow="41" aria-valuemin="0" aria-valuemax="100">
+            <div class="h-full w-[41%] rounded-full bg-gradient-to-l from-phoenix-ember to-golden-amber"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Compact Per-File Status List -->
+      <section aria-label="حالة الملفات" class="flex flex-col gap-sm">
+        <h2 class="font-title text-title-md text-on-surface px-xs" data-design-text-token="title-md">قائمة الملفات (3)</h2>
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline rounded-lg divide-y divide-outline">
+          <!-- File 1: Done -->
+          <div class="flex items-center justify-between gap-md p-md">
+            <div class="flex items-center gap-md min-w-0">
+              <span class="material-symbols-outlined text-title-md text-success shrink-0" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-md text-on-surface truncate" data-design-text-token="body-md">IMG_4091_RAW.dng</span>
+            </div>
+            <span dir="ltr" class="font-mono text-mono-num text-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-num">42.4 MB</span>
+          </div>
+
+          <!-- File 2: Active -->
+          <div class="flex items-center justify-between gap-md p-md">
+            <div class="flex items-center gap-md min-w-0">
+              <span class="material-symbols-outlined text-title-md text-phoenix-ember shrink-0" aria-hidden="true">sync</span>
+              <span class="font-body text-body-md text-on-surface truncate" data-design-text-token="body-md">Project_Render_4K.mp4</span>
+            </div>
+            <span dir="ltr" class="font-mono text-mono-num text-phoenix-ember tabular-nums shrink-0" data-design-text-token="mono-num">64%</span>
+          </div>
+
+          <!-- File 3: Queued -->
+          <div class="flex items-center justify-between gap-md p-md">
+            <div class="flex items-center gap-md min-w-0">
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant shrink-0" aria-hidden="true">schedule</span>
+              <span class="font-body text-body-md text-on-surface-variant truncate" data-design-text-token="body-md">Assets_Archive.zip</span>
+            </div>
+            <span dir="ltr" class="font-mono text-mono-num text-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-num">141.6 MB</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Red Cancel Button -->
+    <footer class="pt-md">
+      <button data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" type="button" class="w-full flex items-center justify-center gap-sm px-xl py-md rounded-md bg-surface border border-error text-error font-label text-label-lg transition-colors duration-tap-feedback ease-tap-feedback hover:bg-surface-elevated">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        <span data-design-text-token="label-lg">إلغاء الإرسال</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>

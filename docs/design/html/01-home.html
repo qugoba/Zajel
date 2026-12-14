@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>زاجل — الرئيسية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#0E0B0A',
+        'on-background': '#F7F3EE',
+        'surface': '#181311',
+        'on-surface': '#F7F3EE',
+        'on-surface-variant': '#A89B93',
+        'surface-elevated': '#231C19',
+        'on-surface-elevated': '#F7F3EE',
+        'outline': '#2E2521',
+        'outline-variant': '#3D312C',
+        'phoenix-ember': '#EB5A28',
+        'phoenix-ember-deep': '#AD3300',
+        'golden-amber': '#E5A93C',
+        'on-golden-amber': '#0E0B0A',
+        'success': '#34C77B',
+        'on-success': '#0E0B0A',
+        'error': '#F04438',
+        'on-error': '#0E0B0A',
+        'pure-white': '#FFFFFF',
+        'pure-black': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"Inter"', 'monospace'],
+      },
+      fontSize: {
+        'display-speed': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-pin': ['24px', { lineHeight: '32px', letterSpacing: '4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+        'mono-num': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'state-transition': '180ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'state-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'state-transition': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto px-lg py-lg flex flex-col gap-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Bar -->
+    <header class="flex items-center justify-between py-xs">
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="الإعدادات" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface border border-outline text-on-surface transition-colors duration-tap-feedback ease-tap-feedback hover:bg-surface-elevated">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+      </button>
+
+      <div class="flex items-center gap-sm">
+        <!-- Faceted geometric origami phoenix bird -->
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <polygon points="16,3 22,12 16,15" fill="#EB5A28"></polygon>
+          <polygon points="16,3 10,12 16,15" fill="#E5A93C"></polygon>
+          <polygon points="4,10 13,14 10,20" fill="#EB5A28"></polygon>
+          <polygon points="28,10 19,14 22,20" fill="#E5A93C"></polygon>
+          <polygon points="10,20 16,15 16,28" fill="#EB5A28"></polygon>
+          <polygon points="22,20 16,15 16,28" fill="#E5A93C"></polygon>
+          <circle cx="16" cy="14" r="2.2" fill="#F7F3EE"></circle>
+        </svg>
+        <h1 class="font-headline text-headline-md text-on-background" data-design-text-token="headline-md">زاجل</h1>
+      </div>
+
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="مسح رمز QR" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface border border-outline text-on-surface transition-colors duration-tap-feedback ease-tap-feedback hover:bg-surface-elevated">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_scanner</span>
+      </button>
+    </header>
+
+    <!-- Readiness Capsule -->
+    <section aria-label="حالة الاتصال" class="flex items-center justify-between gap-sm bg-surface border border-outline rounded-full px-lg py-sm">
+      <div class="flex items-center gap-sm">
+        <span class="w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">جاهز للإرسال والاستقبال</span>
+      </div>
+      <span class="font-mono text-mono-num text-on-surface-variant bg-surface-elevated border border-outline rounded-full px-md py-xs tabular-nums" dir="ltr" data-design-text-token="mono-num">Zajel-81ad</span>
+    </section>
+
+    <!-- Primary Hero Actions: Send & Receive -->
+    <section aria-label="الإجراءات الرئيسية" class="grid grid-cols-2 gap-md">
+      <!-- COMPONENT: card-interactive (Send) -->
+      <a href="#send" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-[116px] rounded-lg bg-phoenix-ember p-lg flex flex-col justify-between text-pure-white transition-opacity duration-tap-feedback ease-tap-feedback hover:opacity-95">
+        <div class="flex items-center justify-between">
+          <span class="material-symbols-outlined text-headline-md text-pure-white" aria-hidden="true">north_east</span>
+          <span class="font-label text-label-sm text-pure-white/80" data-design-text-token="label-sm">مباشر</span>
+        </div>
+        <div>
+          <h2 class="font-headline text-headline-md text-pure-white" data-design-text-token="headline-md">إرسال</h2>
+        </div>
+      </a>
+
+      <!-- COMPONENT: card-interactive-2 (Receive) -->
+      <a href="#receive" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-[116px] rounded-lg bg-surface border-[1.5px] border-golden-amber p-lg flex flex-col justify-between text-on-surface transition-colors duration-tap-feedback ease-tap-feedback hover:bg-surface-elevated">
+        <div class="flex items-center justify-between">
+          <span class="material-symbols-outlined text-headline-md text-golden-amber" aria-hidden="true">south_west</span>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">محلي</span>
+        </div>
+        <div>
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">استقبال</h2>
+        </div>
+      </a>
+    </section>
+
+    <!-- Compact Shortcut Buttons -->
+    <section aria-label="اختصارات سريعة" class="grid grid-cols-2 gap-md">
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex items-center justify-center gap-sm px-lg py-md rounded-md bg-surface-elevated border border-outline text-on-surface-elevated font-label text-label-md transition-colors duration-tap-feedback ease-tap-feedback hover:border-outline-variant">
+        <span class="material-symbols-outlined text-title-md text-phoenix-ember" aria-hidden="true">link</span>
+        <span data-design-text-token="label-md">رابط مباشر</span>
+      </button>
+
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex items-center justify-center gap-sm px-lg py-md rounded-md bg-surface-elevated border border-outline text-on-surface-elevated font-label text-label-md transition-colors duration-tap-feedback ease-tap-feedback hover:border-outline-variant">
+        <span class="material-symbols-outlined text-title-md text-golden-amber" aria-hidden="true">qr_code_2</span>
+        <span data-design-text-token="label-md">رمز QR</span>
+      </button>
+    </section>
+
+    <!-- Recent Transfers -->
+    <main class="flex flex-col gap-sm">
+      <div class="flex items-center justify-between px-xs">
+        <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">آخر التحويلات</h2>
+        <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">اليوم</span>
+      </div>
+
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline rounded-lg divide-y divide-outline overflow-hidden">
+        <!-- Row 1: Sent -->
+        <div class="flex items-center justify-between gap-md p-lg">
+          <div class="flex items-center gap-md min-w-0">
+            <div class="w-10 h-10 rounded-md bg-surface-elevated border border-outline flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md text-on-surface" aria-hidden="true">folder_zip</span>
+            </div>
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">حزمة_التصميم_النهائية.zip</p>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">إلى Zajel-4f92 · منذ ١٢ دقيقة</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-sm shrink-0">
+            <span class="font-mono text-mono-num text-on-surface-variant tabular-nums" dir="ltr" data-design-text-token="mono-num">148.2 MB</span>
+            <span class="material-symbols-outlined text-title-md text-phoenix-ember" aria-label="مرسل">north_east</span>
+          </div>
+        </div>
+
+        <!-- Row 2: Received -->
+        <div class="flex items-center justify-between gap-md p-lg">
+          <div class="flex items-center gap-md min-w-0">
+            <div class="w-10 h-10 rounded-md bg-surface-elevated border border-outline flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md text-on-surface" aria-hidden="true">movie</span>
+            </div>
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">عرض_المنتج_4K.mp4</p>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">من MacBook-Sami · منذ ساعة</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-sm shrink-0">
+            <span class="font-mono text-mono-num text-on-surface-variant tabular-nums" dir="ltr" data-design-text-token="mono-num">612.0 MB</span>
+            <span class="material-symbols-outlined text-title-md text-golden-amber" aria-label="مستلم">south_west</span>
+          </div>
+        </div>
+
+        <!-- Row 3: Sent -->
+        <div class="flex items-center justify-between gap-md p-lg">
+          <div class="flex items-center gap-md min-w-0">
+            <div class="w-10 h-10 rounded-md bg-surface-elevated border border-outline flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md text-on-surface" aria-hidden="true">photo_library</span>
+            </div>
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">صور_الرحلة_RAW (18)</p>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">إلى Galaxy-A55 · أمس</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-sm shrink-0">
+            <span class="font-mono text-mono-num text-on-surface-variant tabular-nums" dir="ltr" data-design-text-token="mono-num">94.5 MB</span>
+            <span class="material-symbols-outlined text-title-md text-phoenix-ember" aria-label="مرسل">north_east</span>
+          </div>
+        </div>
+
+        <!-- Row 4: Received -->
+        <div class="flex items-center justify-between gap-md p-lg">
+          <div class="flex items-center gap-md min-w-0">
+            <div class="w-10 h-10 rounded-md bg-surface-elevated border border-outline flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md text-on-surface" aria-hidden="true">android</span>
+            </div>
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Zajel-v1.0.0-arm64.apk</p>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">من Zajel-4f92 · أمس</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-sm shrink-0">
+            <span class="font-mono text-mono-num text-on-surface-variant tabular-nums" dir="ltr" data-design-text-token="mono-num">18.4 MB</span>
+            <span class="material-symbols-outlined text-title-md text-golden-amber" aria-label="مستلم">south_west</span>
+          </div>
+        </div>
+      </article>
+    </main>
+
+  </div>
+
+
+</body></html>

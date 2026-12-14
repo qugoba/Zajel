@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFF9E6"/><stop offset="28%" stop-color="#FFF2B2" stop-opacity="0.72"/><stop offset="60%" stop-color="#F9C95C" stop-opacity="0.22"/><stop offset="100%" stop-color="#E5A93C" stop-opacity="0"/></radialGradient>
+    <linearGradient id="f0" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F06728"/><stop offset="100%" stop-color="#D94315"/></linearGradient>
+    <linearGradient id="f1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#E65420"/><stop offset="100%" stop-color="#C53512"/></linearGradient>
+    <linearGradient id="f2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#D64015"/><stop offset="100%" stop-color="#B02A0D"/></linearGradient>
+    <linearGradient id="f3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#E95822"/><stop offset="100%" stop-color="#BF3210"/></linearGradient>
+    <linearGradient id="f4" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#D33D14"/><stop offset="100%" stop-color="#A9280D"/></linearGradient>
+    <linearGradient id="f5" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F9CB56"/><stop offset="100%" stop-color="#EA982A"/></linearGradient>
+    <linearGradient id="f6" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F37128"/><stop offset="100%" stop-color="#D84415"/></linearGradient>
+    <linearGradient id="f7" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#EB6A24"/><stop offset="100%" stop-color="#C83912"/></linearGradient>
+    <linearGradient id="f8" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#DA4415"/><stop offset="100%" stop-color="#A5260C"/></linearGradient>
+    <linearGradient id="f9" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#EC5E22"/><stop offset="100%" stop-color="#C03410"/></linearGradient>
+    <linearGradient id="f10" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C63811"/><stop offset="100%" stop-color="#911E09"/></linearGradient>
+    <linearGradient id="f11" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#E65520"/><stop offset="100%" stop-color="#B52D0D"/></linearGradient>
+    <linearGradient id="f12" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#EA5D22"/><stop offset="100%" stop-color="#C13410"/></linearGradient>
+    <linearGradient id="f13" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F8C954"/><stop offset="100%" stop-color="#EB852B"/></linearGradient>
+    <linearGradient id="f14" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F4AA3A"/><stop offset="100%" stop-color="#EB6A24"/></linearGradient>
+    <linearGradient id="f15" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#EC6424"/><stop offset="100%" stop-color="#C53712"/></linearGradient>
+    <linearGradient id="f16" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#E85B20"/><stop offset="100%" stop-color="#BE3310"/></linearGradient>
+    <linearGradient id="f17" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F2862D"/><stop offset="100%" stop-color="#DF4A17"/></linearGradient>
+    <linearGradient id="f18" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F48F2E"/><stop offset="100%" stop-color="#DD4A16"/></linearGradient>
+    <linearGradient id="f19" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F8BF48"/><stop offset="100%" stop-color="#EC8029"/></linearGradient>
+    <linearGradient id="f20" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F5A538"/><stop offset="100%" stop-color="#EB6E24"/></linearGradient>
+    <linearGradient id="f21" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F16D24"/><stop offset="100%" stop-color="#D64114"/></linearGradient>
+    <linearGradient id="f22" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#DC4717"/><stop offset="100%" stop-color="#A8270D"/></linearGradient>
+    <linearGradient id="f23" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#E85A20"/><stop offset="100%" stop-color="#C03310"/></linearGradient>
+    <linearGradient id="f24" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F9C755"/><stop offset="100%" stop-color="#EC7A27"/></linearGradient>
+    <linearGradient id="f25" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F7B746"/><stop offset="100%" stop-color="#E86C22"/></linearGradient>
+  </defs>
+  <polygon points="203.1,131.4 277.9,180.1 266.4,203.1" fill="url(#f0)"/>
+  <polygon points="203.1,131.4 266.4,203.1 218.4,181.5" fill="url(#f1)"/>
+  <polygon points="218.4,181.5 266.4,203.1 248,189.2" fill="url(#f2)"/>
+  <polygon points="277.9,180.1 306.1,243.1 266.4,203.1" fill="url(#f3)"/>
+  <polygon points="266.4,203.1 306.1,243.1 248,189.2" fill="url(#f4)"/>
+  <polygon points="128.6,147 248,189.2 167.6,194.7" fill="url(#f5)"/>
+  <polygon points="138.3,196.5 248,189.2 195.4,235.8" fill="url(#f6)"/>
+  <polygon points="195.4,235.8 248,189.2 204.5,254.6" fill="url(#f7)"/>
+  <polygon points="204.5,254.6 248,189.2 258.1,274.8" fill="url(#f8)"/>
+  <polygon points="258.1,274.8 193,329.8 156.4,326" fill="url(#f9)"/>
+  <polygon points="248.3,314.5 205.9,369.8 201,351" fill="url(#f10)"/>
+  <polygon points="248.3,314.5 231.6,353.5 205.9,369.8" fill="url(#f11)"/>
+  <polygon points="258.1,274.8 248.3,314.5 201,351" fill="url(#f12)"/>
+  <polygon points="258.1,274.8 201,351 148.4,368.1" fill="url(#f13)"/>
+  <polygon points="328.4,203.1 306.1,243.1 299.2,234.4" fill="url(#f14)"/>
+  <polygon points="328.4,203.1 352.1,221.9 306.1,243.1" fill="url(#f15)"/>
+  <polygon points="352.1,221.9 340.3,244.9 322.8,284.9" fill="url(#f16)"/>
+  <polygon points="352.1,221.9 322.8,284.9 306.1,243.1" fill="url(#f17)"/>
+  <polygon points="311.7,187.1 359.8,196.5 328.4,203.1" fill="url(#f18)"/>
+  <polygon points="328.4,203.1 359.8,196.5 366.7,205.2" fill="url(#f19)"/>
+  <polygon points="328.4,203.1 366.7,205.2 352.1,221.9" fill="url(#f20)"/>
+  <polygon points="366.7,205.2 383.4,218.4 352.1,221.9" fill="url(#f21)"/>
+  <polygon points="258.1,274.8 283.2,303.3 248.3,314.5" fill="url(#f22)"/>
+  <polygon points="258.1,274.8 322.8,284.9 283.2,303.3" fill="url(#f23)"/>
+  <polygon points="248,189.2 306.1,243.1 258.1,274.8" fill="url(#f24)"/>
+  <polygon points="258.1,274.8 306.1,243.1 322.8,284.9" fill="url(#f25)"/>
+  <circle cx="297.4" cy="267.1" r="23.7" fill="url(#core)"/>
+  <circle cx="297.4" cy="267.1" r="5.9" fill="#FFFBEA"/>
+</svg>

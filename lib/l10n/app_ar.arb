@@ -1,0 +1,330 @@
+{
+  "@@locale": "ar",
+  "appName": "زاجل",
+  "send": "إرسال",
+  "receive": "استقبال",
+  "recentTransfers": "آخر عمليات النقل",
+  "noRecentTransfers": "لا توجد عمليات نقل بعد",
+  "comingSoon": "قريباً",
+  "showQr": "عرض QR",
+  "scanQr": "مسح QR",
+  "filePickerTitle": "اختيار الملفات",
+  "tabPhotos": "الصور",
+  "tabVideos": "الفيديو",
+  "tabApps": "التطبيقات",
+  "tabFiles": "الملفات",
+  "sendCount": "إرسال ({count})",
+  "@sendCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discoveryTitle": "الأجهزة القريبة",
+  "qrShowTitle": "عرض رمز QR",
+  "qrScanTitle": "مسح رمز QR",
+  "transferTitle": "جاري النقل",
+  "cancel": "إلغاء",
+  "doneTitle": "تم النقل",
+  "openFiles": "فتح الملفات",
+  "sendMore": "إرسال المزيد",
+  "settingsTitle": "الإعدادات",
+  "deviceName": "اسم الجهاز",
+  "downloadFolder": "مجلد التنزيل",
+  "language": "اللغة",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "theme": "المظهر",
+  "themeDark": "داكن",
+  "themeLight": "فاتح",
+  "themeSystem": "حسب النظام",
+  "securityPin": "رمز الأمان (PIN)",
+  "device": "الجهاز",
+  "unavailable": "غير متاح",
+  "searchingDevices": "جاري البحث عن أجهزة قريبة…",
+  "noDevicesFound": "لم يتم العثور على أجهزة. تأكد أن الجهاز الآخر على نفس شبكة الواي فاي ومفتوح عليه زاجل أو LocalSend.",
+  "searchAgain": "إعادة البحث",
+  "readyToReceive": "جاهز للاستقبال باسم {name}",
+  "@readyToReceive": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "preparingFiles": "جاري تحضير الملفات…",
+  "appInParts": "مقسّم إلى {count} أجزاء. قد يحتاج الطرف الآخر تطبيقاً لتثبيت التطبيقات المقسّمة.",
+  "@appInParts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chooseFiles": "اختر ملفات",
+  "noFilesSelected": "لم تختر أي ملف بعد",
+  "pickFilesFirst": "اختر ملفات أولاً",
+  "incomingTitle": "طلب استلام ملفات",
+  "incomingBody": "{sender} يريد إرسال {count} ملف ({size})",
+  "@incomingBody": {
+    "placeholders": {
+      "sender": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "accept": "قبول",
+  "decline": "رفض",
+  "declinedByReceiver": "رفض الجهاز الآخر الطلب",
+  "stopTransferTitle": "إيقاف النقل؟",
+  "stopTransferBody": "النقل ما زال جارياً. إذا خرجت الآن سيتوقف.",
+  "stopTransferConfirm": "إيقاف النقل",
+  "keepTransferring": "متابعة النقل",
+  "receiverBusy": "الجهاز الآخر مشغول بنقل آخر الآن. انتظر حتى ينتهي ثم حاول من جديد.",
+  "serviceFailed": "تعذّر تشغيل خدمة النقل، فلا يمكن الإرسال ولا الاستقبال الآن. أغلق التطبيقات المشابهة ثم أعد المحاولة.",
+  "tryAgain": "حاول مرة ثانية",
+  "chooseAnotherDevice": "اختر جهازاً آخر",
+  "receiverNoSpace": "لا توجد مساحة كافية على الجهاز الآخر لهذه الملفات.",
+  "sendFailed": "فشل الإرسال",
+  "settingsWaitForTransfer": "يوجد نقل جارٍ الآن. غيّر هذا الإعداد بعد انتهائه، لأن تغييره يوقف النقل.",
+  "sendFailedGeneric": "فشل الإرسال. حاول مرة أخرى، وإن تكرر فصدّر السجل من الإعدادات.",
+  "sendInterrupted": "انقطع الاتصال أثناء الإرسال. قرّب الجهازين من بعض ثم حاول مرة أخرى.",
+  "sendRefused": "لم يقبل الجهاز الآخر الطلب، ربما لأن الرمز انتهى. افتح شاشة الاستقبال عليه من جديد ثم أعد المحاولة.",
+  "sendDamaged": "وصل ملف بشكل مختلف عن الأصل، فلم يُحفظ. حاول مرة أخرى.",
+  "enterPin": "أدخل رمز PIN",
+  "pinRequiredHint": "الجهاز الآخر يطلب رمز PIN",
+  "ok": "موافق",
+  "sendingTo": "الإرسال إلى {name}",
+  "@sendingTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeReadyTitle": "جاهز للإرسال والاستقبال",
+  "homeReadySubtitle": "شبكة محلية مباشرة • بدون إنترنت أو إعلانات",
+  "sendSubtitle": "صور، فيديو، مستندات وتطبيقات بسرعة عالية",
+  "receiveSubtitle": "استقبال الملفات من الأجهزة القريبة بدون إنترنت",
+  "directLink": "رابط مباشر",
+  "directLinkSub": "مشاركة عبر المتصفح",
+  "qrTile": "رمز QR",
+  "qrTileSub": "اتصال سريع",
+  "historyClear": "مسح",
+  "directionSent": "أُرسل",
+  "directionReceived": "استُلم",
+  "pickPhotos": "اختيار صور",
+  "pickVideos": "اختيار فيديو",
+  "appsLoading": "جاري تحميل التطبيقات…",
+  "appsNone": "لا توجد تطبيقات",
+  "appsUnsupported": "اختيار التطبيقات متاح على أندرويد فقط",
+  "selectedItems": "{count} عناصر محددة",
+  "readyToSendSize": "جاهز للإرسال • {size}",
+  "clearSelection": "إلغاء التحديد",
+  "searchingNearby": "البحث عن أجهزة مجاورة…",
+  "foundCount": "تم العثور على {count}",
+  "discoveryTip": "تأكد من فتح زاجل على الجهاز الآخر، أو أبقِ على هذه الشاشة للاتصال الفوري بدون إنترنت.",
+  "etaLabel": "الوقت المتبقي",
+  "transferredSoFar": "المنقول حتى الآن",
+  "overallProgress": "التقدم الإجمالي",
+  "fileListTitle": "قائمة الملفات ({count})",
+  "fileDone": "تم النقل بنجاح",
+  "fileWaiting": "قيد الانتظار",
+  "fileSending": "جاري الإرسال",
+  "fileReceiving": "جاري الاستقبال",
+  "etaSeconds": "{s} ث",
+  "etaMinutes": "{m} د {s} ث",
+  "etaHours": "{h} س {m} د",
+  "connectedTo": "متصل مع الجهاز",
+  "@selectedItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@readyToSendSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "@foundCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@fileListTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@etaSeconds": {
+    "placeholders": {
+      "s": {
+        "type": "int"
+      }
+    }
+  },
+  "@etaMinutes": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      },
+      "s": {
+        "type": "int"
+      }
+    }
+  },
+  "@etaHours": {
+    "placeholders": {
+      "h": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "webShareTitle": "المشاركة عبر المتصفح",
+  "webShareIntro": "لجهاز ما عنده زاجل (كمبيوتر، آيفون، تلفاز…). متصفحه يحمّل الملفات مباشرة من هذا الهاتف عبر الواي فاي. لا يمرّ شيء عبر الإنترنت ولا يحتاج اتصالاً بالإنترنت. امسح الرمز أو افتح الرابط من متصفح ذلك الجهاز. ويستطيع أيضاً إرسال ملفات إلى هذا الهاتف.",
+  "webShareWarning": "هذه الصفحة غير مشفّرة (HTTP). استخدمها فقط على شبكة تثق بها، ولا ترسل ملفات حساسة.",
+  "webShareStart": "تشغيل المشاركة",
+  "webShareStop": "إيقاف المشاركة",
+  "webShareRunning": "المشاركة تعمل. أي شخص يملك هذا الرابط على الشبكة يستطيع فتح الصفحة.",
+  "webShareFiles": "ملفات متاحة للتنزيل: {count}",
+  "@webShareFiles": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "webPageTitle": "زاجل",
+  "webPageWarning": "هذه الصفحة غير مشفّرة. استخدمها على شبكة تثق بها فقط.",
+  "webPageDownloads": "تنزيل من هذا الجهاز",
+  "webPageUploads": "إرسال إلى هذا الجهاز",
+  "webPageChoose": "اختر ملفات",
+  "webPageSend": "إرسال",
+  "webPageWaiting": "بانتظار موافقة الجهاز الآخر…",
+  "webPageDone": "تم الإرسال",
+  "webPageDeclined": "رفض الجهاز الآخر الطلب",
+  "webPageBusy": "الجهاز مشغول بنقل آخر، حاول بعد قليل",
+  "webPageFailed": "فشل الإرسال",
+  "webPagePin": "أدخل رمز PIN",
+  "webPageNoFiles": "لا توجد ملفات للتنزيل",
+  "receivingTitle": "جاري الاستقبال",
+  "receivedTitle": "تم الاستقبال",
+  "receiveCancelled": "أُلغي النقل",
+  "receivingFrom": "من الجهاز",
+  "fileSaving": "جاري الحفظ…",
+  "fileSaved": "تم الحفظ",
+  "openFile": "فتح",
+  "savedWhere": "تُحفظ الصور في Pictures والفيديو في Movies والصوت في Music وباقي الملفات في Download، داخل مجلد Zajel.",
+  "savedInAppFolder": "حُفظت الملفات في مجلد التطبيق (أندرويد 9 وما قبله).",
+  "wifiLine": "الواي فاي: {info}",
+  "@wifiLine": {
+    "placeholders": {
+      "info": {
+        "type": "String"
+      }
+    }
+  },
+  "slowLinkHint": "السرعة منخفضة لأن الراوتر يحدّ النقل بين الأجهزة. اطلب من الطرف الآخر أن يضغط «استقبال» ثم أرسل من جديد: ينتقل النقل تلقائياً إلى اتصال مباشر سريع.",
+  "deviceGone": "هذا الجهاز لم يعد متاحاً. ابحث من جديد.",
+  "joinManually": "الانضمام يدوياً",
+  "joinManuallyIntro": "افتح إعدادات الواي فاي واتصل بهذه الشبكة، ثم ارجع واضغط «اتصلت».",
+  "joinPassword": "كلمة السر",
+  "joinConnected": "اتصلت",
+  "copy": "نسخ",
+  "mediaDenied": "نحتاج إذن الوصول إلى الصور والفيديو لعرضها هنا.",
+  "mediaAllow": "السماح بالوصول",
+  "mediaOpenSettings": "فتح الإعدادات",
+  "mediaLimited": "سمحت بجزء من الصور فقط. يمكنك تغيير ذلك من الإعدادات.",
+  "mediaEmpty": "لا توجد عناصر",
+  "mediaUnsupported": "عرض الصور والفيديو متاح على أندرويد وآيفون فقط. استخدم تبويب الملفات.",
+  "mediaUnreadable": "تعذّر قراءة هذا الملف",
+  "filesAndroidNote": "لا يسمح أندرويد للتطبيقات بعرض كل الملفات تلقائياً. اختر الملفات من مدير الملفات.",
+  "reviewSelection": "مراجعة المحدد",
+  "qrShowLanNote": "جهاز على نفس الواي فاي؟ يكفي أن يضغط المرسل على اسم هذا الجهاز، وسينتقل تلقائياً إلى الاتصال المباشر السريع بدون مسح الرمز.",
+  "qrShowIntro": "اطلب من الجهاز الآخر مسح هذا الرمز. سيتصل بهذا الجهاز مباشرة بدون إنترنت أو راوتر.",
+  "qrPinLabel": "رمز PIN",
+  "qrNetworkLabel": "الشبكة",
+  "qrStarting": "جاري تجهيز الاتصال…",
+  "qrScanHint": "وجّه الكاميرا نحو رمز QR المعروض على الجهاز الآخر",
+  "qrInvalid": "هذا الرمز ليس رمز زاجل",
+  "qrConnecting": "جاري الاتصال بالجهاز…",
+  "cameraDenied": "تم رفض إذن الكاميرا. اسمح بالوصول إلى الكاميرا لمسح الرمز.",
+  "retry": "إعادة المحاولة",
+  "tfPermission": "اسمح بإذن «الأجهزة القريبة» (أو «الموقع» على أندرويد 12 وما قبله) ثم أعد المحاولة.",
+  "tfLocation": "شغّل خدمة الموقع في الجهاز، فهي مطلوبة على أندرويد 12 وما قبله.",
+  "tfWifi": "شغّل الواي فاي (لا يلزم الاتصال بشبكة).",
+  "tfUnsupported": "هذا الجهاز لا يدعم هذه الميزة.",
+  "tfBusy": "الواي فاي مشغول. أوقف نقطة الاتصال الخاصة بالجوال أو أي اتصال Wi-Fi Direct ثم حاول مجدداً.",
+  "tfTimeout": "انتهت مهلة الاتصال. قرّب الجهازين من بعض وحاول مرة أخرى.",
+  "tfFailed": "تعذّر إنشاء الاتصال.",
+  "tfHotspotStopped": "توقفت الشبكة التي أنشأها هذا الجهاز للرمز، ربما لأن الواي فاي أُطفئ. اضغط إعادة المحاولة لإنشاء رمز جديد.",
+  "suggestQr": "لم نجد أجهزة. جرّب رمز QR للاتصال بدون راوتر.",
+  "wifiDirect": "Wi-Fi Direct",
+  "directSearch": "البحث عبر Wi-Fi Direct",
+  "directVisible": "إظهار هذا الجهاز عبر Wi-Fi Direct",
+  "directVisibleOn": "هذا الجهاز ظاهر عبر Wi-Fi Direct",
+  "directStop": "إيقاف الظهور",
+  "directBadge": "مباشر",
+  "directNone": "لم يُعثر على أجهزة عبر Wi-Fi Direct",
+  "exportLogs": "تصدير السجل",
+  "exportLogsSub": "ملف نصي محلي بدون أسماء ملفات أو رموز أو بيانات شخصية. يُحفظ حيث تختار.",
+  "clearLogs": "مسح السجل",
+  "logsSaved": "تم حفظ السجل",
+  "logsEmpty": "السجل فارغ",
+  "logsExportFailed": "تعذّر حفظ السجل",
+  "defaultValue": "الافتراضي",
+  "editDeviceName": "تعديل اسم الجهاز",
+  "save": "حفظ",
+  "chooseFolder": "اختيار مجلد",
+  "downloadFolderFixed": "على أندرويد تُحفظ الملفات في مجلد التطبيق.",
+  "downloadFolderPublic": "الصور / الفيديو / الصوت / التنزيلات ← Zajel",
+  "pinNotSet": "بدون رمز",
+  "pinDialogHint": "من 4 إلى 8 أرقام. يُطلب من الجهاز المرسل قبل إرسال أي ملف.",
+  "pinInvalid": "يجب أن يكون الرمز من 4 إلى 8 أرقام",
+  "clearPin": "إزالة الرمز",
+  "transferNotification": "جاري نقل الملفات…",
+  "benchmarkTitle": "اختبار السرعة",
+  "benchmarkIntro": "يرسل بيانات تجريبية إلى جهاز زاجل آخر بدون حفظ أي ملف، ويقيس السرعة وزمن الاتصال واستهلاك المعالج. يعمل مع زاجل فقط.",
+  "benchmarkRun": "ابدأ الاختبار",
+  "benchmarkSize": "حجم البيانات",
+  "benchmarkConnect": "زمن الاتصال",
+  "benchmarkCpu": "المعالج",
+  "benchmarkNoPeer": "اختر جهاز زاجل قريب لبدء الاختبار",
+  "benchmarkFailed": "فشل الاختبار. تأكد أن الجهاز الآخر يشغّل زاجل وليس تطبيقاً آخر.",
+  "benchmarkRunning": "جاري الاختبار…",
+  "filesCount": "{count} ملف",
+  "@filesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "brandSignature": "نواة · فريق فينكس",
+  "brandVersion": "الإصدار {version}",
+  "@brandVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
+}
